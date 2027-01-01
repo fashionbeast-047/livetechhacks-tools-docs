@@ -1,3 +1,4 @@
 site_name: LiveTechHacks Free Developer Tools Guide
 nav:
   - Home: index.md
+site_description: Practical technical reference on inspecting JSON Web Tokens (JWT) and RFC 7519 claims safely.
